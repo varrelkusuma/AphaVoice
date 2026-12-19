@@ -2,7 +2,7 @@
 This repository contains the official implementation and research code for [AphaVoice: Text-to-Speech Model for Aphasia Patient Simulation]. The project builds a text-to-speech model to simulate aphasia with Matcha-TTS (VCTK checkpoint) as the model foundation.
 
 ## 📌 Overview  
-AphaVoice is a specialized Text-to-Speech (TTS) model designed to simulate non-fluent aphasic speech for medical student training and clinical simulation. AphaVoice fine-tunes the non-autoregressive architecture of Matcha-TTS to accurately map the distinct temporal and phonetic dysfluencies characteristic of post-stroke aphasia.
+AphaVoice is a specialized Text-to-Speech (TTS) model designed to simulate non-fluent aphasic speech for medical student training and clinical simulation. AphaVoice fine-tunes the non-autoregressive architecture of Matcha-TTS to accurately map the distinct temporal and phonetic dysfluencies characteristic of post-stroke aphasia. Audio demos are available here: https://varrelkusuma.site/aphavoice
 
 ## 📂 Repository Structure  
 ```text
